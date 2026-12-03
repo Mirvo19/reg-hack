@@ -29,6 +29,7 @@ from flask import (
     session,
     url_for,
 )
+from werkzeug.middleware.proxy_fix import ProxyFix
 
 from db import (
     BASE_DIR,
@@ -508,6 +509,7 @@ def create_app(test_config: dict[str, Any] | None = None) -> Flask:
         template_folder=str(BASE_DIR / "templates"),
         static_folder=str(BASE_DIR / "static"),
     )
+    flask_app.wsgi_app = ProxyFix(flask_app.wsgi_app, x_for=1, x_proto=1, x_host=1)
 
     secret_key = os.environ.get("SECRET_KEY", "").strip()
     if not secret_key and not (test_config and test_config.get("SECRET_KEY")):
