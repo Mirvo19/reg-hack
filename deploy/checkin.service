@@ -1,6 +1,7 @@
 [Unit]
 Description=DeerHack Check-In & ID Tracker (Flask + Gunicorn)
-After=network.target
+After=network-online.target
+Wants=network-online.target
 
 [Service]
 Type=simple
@@ -12,4 +13,4 @@ Restart=always
 RestartSec=3
 
 [Install]
-WantedBy=default.target
+WantedBy=multi-user.target
