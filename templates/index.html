@@ -1,0 +1,169 @@
+{% extends "base.html" %}
+
+{% block title %}{{ event_config.event_name }} — Teams{% endblock %}
+
+{% block body %}
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-group">
+      {% if logo_info.url %}
+        <img src="{{ logo_info.url }}" alt="{{ event_config.event_name }} logo" class="topbar-logo">
+      {% else %}
+        <span class="logo-fallback">{{ event_config.event_name[:2] | upper }}</span>
+      {% endif %}
+      <div class="brand-text">
+        <span class="brand-name">{{ event_config.event_name }}</span>
+        {% if event_config.event_date %}
+          <span class="brand-date">{{ event_config.event_date }}</span>
+        {% endif %}
+      </div>
+    </div>
+
+    <div class="topbar-actions">
+      <button type="button" id="open-walkin-btn" class="btn btn-accent btn-sm">+ Walk-In</button>
+      <a href="{{ url_for('export_csv') }}" class="btn btn-outline btn-sm">CSV</a>
+      <a href="{{ url_for('export_backup') }}" class="btn btn-outline btn-sm">Backup</a>
+      <button type="button" id="theme-toggle-btn" class="btn btn-ghost btn-sm">Dark Mode</button>
+      <form method="post" action="{{ url_for('logout') }}" class="inline-form">
+        <button type="submit" class="btn btn-ghost btn-sm">Log Out</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main class="workspace">
+  <div id="status-banner" class="alert alert-danger hidden" role="alert" aria-live="polite"></div>
+
+  <section class="counters-grid" aria-label="Totals">
+    <div class="counter-card">
+      <span class="counter-label">Teams</span>
+      <span class="counter-value" id="stat-teams">{{ stats.total_teams }}</span>
+    </div>
+    <div class="counter-card counter-success">
+      <span class="counter-label">Checked In</span>
+      <span class="counter-value" id="stat-checked-in">{{ stats.checked_in }} / {{ stats.total }}</span>
+    </div>
+    <div class="counter-card counter-accent">
+      <span class="counter-label">ID Verified</span>
+      <span class="counter-value" id="stat-id-verified">{{ stats.id_verified }} / {{ stats.total }}</span>
+    </div>
+    <div class="counter-card counter-warning">
+      <span class="counter-label">Veg / Non-Veg</span>
+      <span class="counter-value" id="stat-food">{{ stats.veg }} / {{ stats.non_veg }}</span>
+    </div>
+  </section>
+
+  <section class="controls-bar" aria-label="Search and filter">
+    <div class="search-wrap">
+      <input
+        type="search"
+        id="search-input"
+        class="search-input"
+        placeholder="Search team, member, or school… (/)"
+        autocomplete="off"
+        spellcheck="false"
+        autofocus
+      >
+    </div>
+
+    <div class="filter-tabs" role="tablist" aria-label="Status filters">
+      <button type="button" class="filter-tab is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+      <button type="button" class="filter-tab" data-filter="pending" role="tab" aria-selected="false">Pending</button>
+      <button type="button" class="filter-tab" data-filter="complete" role="tab" aria-selected="false">Checked In</button>
+      <button type="button" class="filter-tab" data-filter="missing_id" role="tab" aria-selected="false">Missing ID</button>
+    </div>
+
+    <select id="food-filter" class="select-input select-compact" aria-label="Food preference filter">
+      <option value="all">Food: All</option>
+      {% for opt in food_options %}
+        <option value="{{ opt }}">{{ opt }}</option>
+      {% endfor %}
+    </select>
+  </section>
+
+  <section aria-label="Teams">
+    <div id="team-grid" class="team-grid"></div>
+    <div id="empty-state" class="empty-state hidden">No teams match your search.</div>
+  </section>
+</main>
+
+<div id="walkin-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="walkin-modal-title">
+  <div class="modal-panel">
+    <div class="modal-header">
+      <h2 id="walkin-modal-title" class="modal-title">Add Walk-In Team</h2>
+      <button type="button" id="close-walkin-btn" class="btn btn-ghost btn-sm">Close</button>
+    </div>
+
+    <div id="walkin-error" class="alert alert-danger hidden" role="alert"></div>
+
+    <form id="walkin-form" class="walkin-form">
+      <div class="form-grid-2">
+        <div class="form-row">
+          <label for="walkin-team-name" class="field-label">Team Name</label>
+          <input id="walkin-team-name" name="team_name" type="text" class="text-input" maxlength="120" placeholder="Team name">
+        </div>
+        <div class="form-row">
+          <label for="walkin-leader-name" class="field-label">Leader <span class="required-mark">*</span></label>
+          <input id="walkin-leader-name" name="leader_name" type="text" class="text-input" required maxlength="160" placeholder="Full name">
+        </div>
+      </div>
+
+      <div class="form-row">
+        <label for="walkin-members" class="field-label">Members (comma-separated)</label>
+        <input id="walkin-members" name="members" type="text" class="text-input" placeholder="Member 2, Member 3">
+      </div>
+
+      <div class="form-grid-2">
+        <div class="form-row">
+          <label for="walkin-org" class="field-label">School</label>
+          <input id="walkin-org" name="school_or_org" type="text" class="text-input" maxlength="160" placeholder="School or college">
+        </div>
+        <div class="form-row">
+          <label for="walkin-food" class="field-label">Food</label>
+          <select id="walkin-food" name="food_preference" class="select-input">
+            {% for opt in food_options %}
+              <option value="{{ opt }}">{{ opt }}</option>
+            {% endfor %}
+          </select>
+        </div>
+      </div>
+
+      <div class="walkin-checks">
+        {% for item in checklist_items %}
+          <label class="check-option">
+            <input
+              type="checkbox"
+              name="flag_{{ item.key }}"
+              data-flag-key="{{ item.key }}"
+              {% if item.key == "checked_in" %}checked{% endif %}
+            >
+            <span>{{ item.label }}</span>
+          </label>
+        {% endfor %}
+      </div>
+
+      <div class="form-row">
+        <label for="walkin-notes" class="field-label">Note</label>
+        <input id="walkin-notes" name="notes" type="text" class="text-input" maxlength="1000" placeholder="Optional">
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" id="cancel-walkin-btn" class="btn btn-outline">Cancel</button>
+        <button type="submit" id="submit-walkin-btn" class="btn btn-accent">Create Team</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script id="initial-teams-data" type="application/json">
+{{ {
+  "teams": teams,
+  "stats": stats,
+  "foodOptions": food_options
+} | tojson }}
+</script>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+{% endblock %}

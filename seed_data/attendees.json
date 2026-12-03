@@ -1,0 +1,463 @@
+[
+  {
+    "team_code": "TEAM-001",
+    "team_name": "QuadCode",
+    "leader_name": "Aayush Sah",
+    "school_or_org": "St. Xavier's College, Maitighar",
+    "contact_phone": "9820272423",
+    "contact_email": "026neb718@sxc.edu.np",
+    "has_mentor": false,
+    "mentor_name": "",
+    "food_note_raw": "0 Veg, 2 Non-Veg",
+    "attachment_url": "https://drive.google.com/open?id=1KZIJcSV6uJLDat7xu19P1hjEmvTejXet",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=1jXmrtjwbMMUUgZmLIopWxZifd-Jhq2HG",
+      "https://drive.google.com/file/d/1ZT_td71H-XO8rDU-hnNHAXAvQSzoZLjp/view?usp=sharing"
+    ],
+    "registered_at": "2026-12-02 16:20:04",
+    "members": [
+      { "attendee_id": "TEAM-001-01", "full_name": "Aayush Sah", "role": "leader", "email": "026neb718@sxc.edu.np", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-001-02", "full_name": "Diwash Giri", "role": "member", "food_preference": "Non-Veg" }
+    ]
+  },
+  {
+    "team_code": "TEAM-002",
+    "team_name": "Pepsicola",
+    "leader_name": "Prasang Dahal",
+    "school_or_org": "Rato Bangala School",
+    "contact_phone": "9709184744",
+    "contact_email": "prasang.dahal@gmail.com",
+    "has_mentor": false,
+    "mentor_name": "",
+    "food_note_raw": "3 Non veg",
+    "attachment_url": "https://drive.google.com/open?id=1LMOzz1U61N4psOeKEHnx_AF5iBx4ZRW1",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=1-bPoKbqDWbYoN6Xi-O-bANmXWcS83Z1T",
+      "https://drive.google.com/open?id=1t2kKHAc1wLcHdaOoyDZkEwG7jJeXa0Me",
+      "https://drive.google.com/open?id=1LJYkC3hcj35EgQeS5JnXMJcJH36WLIYE"
+    ],
+    "registered_at": "2026-12-02 17:09:00",
+    "members": [
+      { "attendee_id": "TEAM-002-01", "full_name": "Prasang Dahal", "role": "leader", "email": "prasang.dahal@gmail.com", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-002-02", "full_name": "Suyash Raj Acharya", "role": "member", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-002-03", "full_name": "Sanchit Siwakoti", "role": "member", "food_preference": "Non-Veg" }
+    ]
+  },
+  {
+    "team_code": "TEAM-003",
+    "team_name": "Vistro",
+    "leader_name": "Sambriddha Bhattarai",
+    "school_or_org": "Trinity Int'l College & KMSS",
+    "contact_phone": "9761166577",
+    "contact_email": "supremekoirala2066@gmail.com",
+    "has_mentor": false,
+    "mentor_name": "",
+    "food_note_raw": "veg - 2, non-veg - 1",
+    "attachment_url": "https://drive.google.com/open?id=1S-LxR2ee6Am0B4iIszcc31hsPq0vOYe1",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=17A2kucqAx_0iyXsKTfpxaRZrqLNxMlEk",
+      "https://drive.google.com/open?id=1u4QoNaBxSMChD4VcVkTx5uSdsTFpNEoB",
+      "https://drive.google.com/open?id=1wm3g4ySoi_GCYG9KApgnPzAL8IaRB2ru"
+    ],
+    "registered_at": "2026-12-02 17:13:37",
+    "members": [
+      { "attendee_id": "TEAM-003-01", "full_name": "Sambriddha Bhattarai", "role": "leader", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-003-02", "full_name": "Supreme Koirala", "role": "member", "email": "supremekoirala2066@gmail.com", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-003-03", "full_name": "Anush Paudel", "role": "member", "food_preference": "Unset" }
+    ]
+  },
+  {
+    "team_code": "TEAM-004",
+    "team_name": "Bhanubhakta",
+    "leader_name": "Subrat Lamichhane",
+    "school_or_org": "Bhanubhakta Memorial School",
+    "contact_phone": "9743911535",
+    "contact_email": "subrat.py@gmail.com",
+    "has_mentor": false,
+    "mentor_name": "",
+    "food_note_raw": "non-veg = 4",
+    "attachment_url": "https://drive.google.com/open?id=1-Xj1kpLAmbUkoceSWeHS0ReuhR5ZP5sM",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=1BnR6VYCBhXtjRmRsceR-Xb0eR4XuXoaY",
+      "https://drive.google.com/open?id=1cMKibiK_mcx6BkP-FgMbVcKabiA8CyuP",
+      "https://drive.google.com/open?id=1iBevYaRY9zlL3zU9dZH0eWSkanPhR2s7",
+      "https://drive.google.com/open?id=1Ml-9kYqnbqzQTydncwnx95KuDNZo1qWT"
+    ],
+    "registered_at": "2026-12-02 17:20:03",
+    "members": [
+      { "attendee_id": "TEAM-004-01", "full_name": "Subrat Lamichhane", "role": "leader", "email": "subrat.py@gmail.com", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-004-02", "full_name": "Unnati Thakur", "role": "member", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-004-03", "full_name": "Ashlesh Pokhrel", "role": "member", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-004-04", "full_name": "Abiral Kafle", "role": "member", "food_preference": "Non-Veg" }
+    ]
+  },
+  {
+    "team_code": "TEAM-005",
+    "team_name": "Team Karatsubaz",
+    "leader_name": "Salin Adhikari",
+    "school_or_org": "Rato Bangala School",
+    "contact_phone": "9741831152",
+    "contact_email": "asalinadhikari@gmail.com",
+    "has_mentor": false,
+    "mentor_name": "",
+    "food_note_raw": "Non-veg = 3",
+    "attachment_url": "https://drive.google.com/open?id=1tajq4IDAo2pbpBIKJwaznifMtDKi3Uxu",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=1te9J7mzWZek1R4I45mzmzaTKc8l1WCIA",
+      "https://drive.google.com/open?id=1hCJkjiojFZ8vUcdTuG3kOJGrNqg87c7d",
+      "https://drive.google.com/open?id=1x9wQ3jPd3tYHa0MXXvseYyQH2GGJYTGY"
+    ],
+    "registered_at": "2026-12-02 17:57:31",
+    "members": [
+      { "attendee_id": "TEAM-005-01", "full_name": "Salin Adhikari", "role": "leader", "email": "asalinadhikari@gmail.com", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-005-02", "full_name": "Larak Yakthumba", "role": "member", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-005-03", "full_name": "Shreyan Karmacharya", "role": "member", "food_preference": "Non-Veg" }
+    ]
+  },
+  {
+    "team_code": "TEAM-006",
+    "team_name": "Team SAMB",
+    "leader_name": "Sushant Kumar Ray",
+    "school_or_org": "Sainik Awasiya Mahavidyalaya Bhaktapur",
+    "contact_phone": "9866035186",
+    "contact_email": "sushantray160@gmail.com",
+    "has_mentor": true,
+    "mentor_name": "Nabin Krishna Maskey",
+    "food_note_raw": "veg - 1, non-veg - 3 (including mentor)",
+    "attachment_url": "https://drive.google.com/open?id=1kSUK39Rs1WFORBXgeIaEWA2Wg8tZI6wn",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=1Da1G3ydiHuk2D2z3kAiY5lYBFqJCGipB",
+      "https://drive.google.com/open?id=15R9-TED_BquB9zMPj-HDelUNvYKY3ceV",
+      "https://drive.google.com/open?id=1aFsDOwfXtq4qmNzM3c9CjpSyNw-Xjjtz"
+    ],
+    "registered_at": "2026-12-02 19:43:58",
+    "members": [
+      { "attendee_id": "TEAM-006-01", "full_name": "Sushant Kumar Ray", "role": "leader", "email": "sushantray160@gmail.com", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-006-02", "full_name": "Hardik Acharya", "role": "member", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-006-03", "full_name": "Biplab Basnet", "role": "member", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-006-04", "full_name": "Nabin Krishna Maskey", "role": "mentor", "food_preference": "Unset" }
+    ]
+  },
+  {
+    "team_code": "TEAM-007",
+    "team_name": "Trinova",
+    "leader_name": "Binaya Adhikari",
+    "school_or_org": "St. Xavier's College",
+    "contact_phone": "9768566660",
+    "contact_email": "adhikaribinaya30@gmail.com",
+    "has_mentor": false,
+    "mentor_name": "",
+    "food_note_raw": "1 veg 2 non-veg",
+    "attachment_url": "https://drive.google.com/open?id=1Un6cS3RXz0ZmRc9zI3rOHx7AGZGd2W6X",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=1pIVkFpbs4FqS_7urcnyru1n5SFBooZWt",
+      "https://drive.google.com/open?id=1G3MAYlKCjndzc0NcWpAyBnFbU5vShed8",
+      "https://drive.google.com/open?id=11sxk1uAAciwhxXaSnvJ1AWmKeCyguETg"
+    ],
+    "registered_at": "2026-12-02 23:15:52",
+    "members": [
+      { "attendee_id": "TEAM-007-01", "full_name": "Binaya Adhikari", "role": "leader", "email": "adhikaribinaya30@gmail.com", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-007-02", "full_name": "Anup Koirala", "role": "member", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-007-03", "full_name": "Anup Chand", "role": "member", "food_preference": "Unset" }
+    ]
+  },
+  {
+    "team_code": "TEAM-008",
+    "team_name": "TOT",
+    "leader_name": "Aayush Bhatta",
+    "school_or_org": "Trinity International SS & College",
+    "contact_phone": "9765347575",
+    "contact_email": "eca@trinitycollege.edu.np",
+    "has_mentor": true,
+    "mentor_name": "Bishwo Khatiwada",
+    "food_note_raw": "0 Veg, 5 Non-Veg",
+    "attachment_url": "https://drive.google.com/open?id=1iEZrZSxktK-bSiEuQ7EeweYIffi5Xmw5",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=1T0YqKmQOz5Ul80XpoWjA9dNKGb8lSkZq"
+    ],
+    "registered_at": "2026-12-03 09:44:07",
+    "members": [
+      { "attendee_id": "TEAM-008-01", "full_name": "Aayush Bhatta", "role": "leader", "email": "eca@trinitycollege.edu.np", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-008-02", "full_name": "Bhijan KC", "role": "member", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-008-03", "full_name": "Drishya Adhikari", "role": "member", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-008-04", "full_name": "Rabi Dahal", "role": "member", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-008-05", "full_name": "Bishwo Khatiwada", "role": "mentor", "food_preference": "Non-Veg" }
+    ]
+  },
+  {
+    "team_code": "TEAM-009",
+    "team_name": "BBS Nebula",
+    "leader_name": "Eva Bhattarai",
+    "school_or_org": "Bal Batika School",
+    "contact_phone": "9700069281",
+    "contact_email": "info@balbatikaschool.edu.np",
+    "has_mentor": true,
+    "mentor_name": "Sangam Thapa",
+    "food_note_raw": "1 Veg, 4 Non-Veg",
+    "attachment_url": "https://drive.google.com/open?id=18fLI6ZfU7p8Enw3tOw_QRoKxDv2gSgNd",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=1CSlO6RmoR9AinBOghq1wOc5Gz59hT9IQ",
+      "https://drive.google.com/open?id=1feOKCJdwNnbHZqBedWbzF7iLD8_WesUG",
+      "https://drive.google.com/open?id=1G6X8SUs9Hfzcxv9lztCrxvVLzqQPZMh9",
+      "https://drive.google.com/open?id=1xy0z1AVSe1bberbTvYVmxZDDPT0z2lPm"
+    ],
+    "registered_at": "2026-12-03 17:47:36",
+    "members": [
+      { "attendee_id": "TEAM-009-01", "full_name": "Eva Bhattarai", "role": "leader", "email": "info@balbatikaschool.edu.np", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-009-02", "full_name": "Aashish Sah", "role": "member", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-009-03", "full_name": "Samrat KC", "role": "member", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-009-04", "full_name": "Suyash Maan Shrestha", "role": "member", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-009-05", "full_name": "Sangam Thapa", "role": "mentor", "food_preference": "Unset" }
+    ]
+  },
+  {
+    "team_code": "TEAM-010",
+    "team_name": "RivieraHac",
+    "leader_name": "Aaradhya Raj Sapkota",
+    "school_or_org": "Riviera International Academy",
+    "contact_phone": "9860749281",
+    "contact_email": "sagarhem068@gmail.com",
+    "has_mentor": true,
+    "mentor_name": "",
+    "food_note_raw": "5 Non veg",
+    "attachment_url": "https://drive.google.com/open?id=1V9VSjKVRD_k9MROtkkEarfO2UmNDZNDx",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=12KM6kXTEcaK3zF7izk1zN598EJTZHVhc"
+    ],
+    "registered_at": "2026-12-03 17:59:53",
+    "members": [
+      { "attendee_id": "TEAM-010-01", "full_name": "Aaradhya Raj Sapkota", "role": "leader", "email": "sagarhem068@gmail.com", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-010-02", "full_name": "Lewang Tamang", "role": "member", "food_preference": "Non-Veg" }
+    ]
+  },
+  {
+    "team_code": "TEAM-011",
+    "team_name": "ZP CODE",
+    "leader_name": "Anish Shrestha",
+    "school_or_org": "Kanjirowa National School",
+    "contact_phone": "9840220900",
+    "contact_email": "aneesshrestha85@gmail.com",
+    "has_mentor": false,
+    "mentor_name": "Kushal Adhikari",
+    "food_note_raw": "Non-veg: 2",
+    "attachment_url": "https://drive.google.com/open?id=1vMF7dGnS6Hnppki_6p5_mvBlgq5D5DRr",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=17NhBKM4W6kUg3wjI-ar-Ii-g7kA52aa6",
+      "https://drive.google.com/open?id=11atVHf_2ml8MW2IbRm8vgSJ7E16VLgna"
+    ],
+    "registered_at": "2026-12-03 18:12:16",
+    "members": [
+      { "attendee_id": "TEAM-011-01", "full_name": "Anish Shrestha", "role": "leader", "email": "aneesshrestha85@gmail.com", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-011-02", "full_name": "Priyanshu Bhuju", "role": "member", "food_preference": "Non-Veg" }
+    ]
+  },
+  {
+    "team_code": "TEAM-012",
+    "team_name": "Digira",
+    "leader_name": "Divya Darsheel Sharma",
+    "school_or_org": "National School of Sciences (NIST), Lainchour, Kathmandu",
+    "contact_phone": "9700755269",
+    "contact_email": "divyadarsheel.dds@gmail.com",
+    "has_mentor": false,
+    "mentor_name": "",
+    "food_note_raw": "4 Non - Veg",
+    "attachment_url": "https://drive.google.com/open?id=1LZKfF2ARZHpJGRtFkXVXMkE5E313TNOG",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=1WHQjHiA88Qsh-Uu4mC8M1e55JimTOQJn",
+      "https://drive.google.com/open?id=1_page5kGZ5SzKWeANOpGoHWx631_Cgxy",
+      "https://drive.google.com/open?id=1m1R5DiK5gP5vw4QjYgf8Jb_eZrq3ze9x",
+      "https://drive.google.com/open?id=1xNh70t1Qu0M0AybEbXwTWm7iH3OG89ba"
+    ],
+    "registered_at": "2026-12-03 18:29:35",
+    "members": [
+      { "attendee_id": "TEAM-012-01", "full_name": "Divya Darsheel Sharma", "role": "leader", "email": "divyadarsheel.dds@gmail.com", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-012-02", "full_name": "Abhi Gautam", "role": "member", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-012-03", "full_name": "Nabin Bikram Thapa", "role": "member", "email": "nabinthapaofc@gmail.com", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-012-04", "full_name": "Bardan Budha", "role": "member", "email": "bardanbudha30@gmail.com", "food_preference": "Non-Veg" }
+    ]
+  },
+  {
+    "team_code": "TEAM-013",
+    "team_name": "TrustMeBro",
+    "leader_name": "Rodin Katuwal",
+    "school_or_org": "Reliance Public School",
+    "contact_phone": "9851176363",
+    "contact_email": "linkrodin@gmail.com",
+    "has_mentor": true,
+    "mentor_name": "Birendra Manandhar",
+    "food_note_raw": "3 non veg ,1 veg",
+    "attachment_url": "https://drive.google.com/open?id=1UwfHoAq__gjsyF0Rs0lS4oGLqy4lPlEP",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=14ZRQsSlvqtHZWgFddujCDvyWH1o2kP8K",
+      "https://drive.google.com/open?id=1BU1otL3IeInqGY5x-fbU83wCWjMQb8Sp",
+      "https://drive.google.com/open?id=1mRBiEuCm1kUOFfBVgvS_KWNlUJY-_D75",
+      "https://drive.google.com/open?id=1DB4voW1imNt68DvKmPkO0T-mXCO0iklj"
+    ],
+    "registered_at": "2026-12-03 18:32:50",
+    "members": [
+      { "attendee_id": "TEAM-013-01", "full_name": "Rodin Katuwal", "role": "leader", "email": "linkrodin@gmail.com", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-013-02", "full_name": "Riwaz Makaju", "role": "member", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-013-03", "full_name": "Roshan Sibakoti", "role": "member", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-013-04", "full_name": "Dikila Sherpa", "role": "member", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-013-05", "full_name": "Birendra Manandhar", "role": "mentor", "email": "birendra.manandhar@rps.edu.np", "food_preference": "Unset" }
+    ]
+  },
+  {
+    "team_code": "TEAM-014",
+    "team_name": "Error 404",
+    "leader_name": "Sagar Aryal",
+    "school_or_org": "Uniglobe SS College",
+    "contact_phone": "9715006900",
+    "contact_email": "sa5322895@gmail.com",
+    "has_mentor": false,
+    "mentor_name": "",
+    "food_note_raw": "Non veg-3",
+    "attachment_url": "https://drive.google.com/open?id=1ldzGKeqhb9PQYQO82XjbkIos_YP5jVLS",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=1qEjR-ByRHyoU5DzS1IGH6YHaGl09Kt9H",
+      "https://drive.google.com/open?id=1bL9sUJ_A1yrsqGBz-Cb-1HZZNT88cOom",
+      "https://drive.google.com/open?id=1Z144AjvUyJ1P25tdAc13bKFU8L0OES3b"
+    ],
+    "registered_at": "2026-12-03 18:53:48",
+    "members": [
+      { "attendee_id": "TEAM-014-01", "full_name": "Sagar Aryal", "role": "leader", "email": "sa5322895@gmail.com", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-014-02", "full_name": "Suprab Chaulagain", "role": "member", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-014-03", "full_name": "Aaditya Khanal", "role": "member", "food_preference": "Non-Veg" }
+    ]
+  },
+  {
+    "team_code": "TEAM-015",
+    "team_name": "Kernel Panic",
+    "leader_name": "Shubham Sarraf",
+    "school_or_org": "Uniglobe SS College",
+    "contact_phone": "9820997239",
+    "contact_email": "shubhamsarraf8330475@uniglobecollege.edu.np",
+    "has_mentor": false,
+    "mentor_name": "",
+    "food_note_raw": "non veg = 2",
+    "attachment_url": "https://drive.google.com/open?id=1IsSF4-V1Mju0pwhdkxAjKaMn5vFb-XT_",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=1IQMBqP439XJDCIO3-AWMuhhnbqAeot46"
+    ],
+    "registered_at": "2026-12-03 19:02:20",
+    "members": [
+      { "attendee_id": "TEAM-015-01", "full_name": "Shubham Sarraf", "role": "leader", "email": "shubhamsarraf8330475@uniglobecollege.edu.np", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-015-02", "full_name": "Rohan Shrestha", "role": "member", "food_preference": "Non-Veg" }
+    ]
+  },
+  {
+    "team_code": "TEAM-016",
+    "team_name": "ND-Team",
+    "leader_name": "Nyusan Bhandari",
+    "school_or_org": "Kanjirowa National School",
+    "contact_phone": "9768644935",
+    "contact_email": "nayouzanbhandari@gmail.com",
+    "has_mentor": false,
+    "mentor_name": "Kushal Adhikari",
+    "food_note_raw": "Non-veg; 2 people",
+    "attachment_url": "https://drive.google.com/open?id=1z8yMra2WXLIc9Y6QkzAUi7I8c-j9CqIs",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=1Ia2tb8tQvV0PX7_bAftYVLxMAKmuK5If"
+    ],
+    "registered_at": "2026-12-03 19:10:36",
+    "members": [
+      { "attendee_id": "TEAM-016-01", "full_name": "Nyusan Bhandari", "role": "leader", "email": "nayouzanbhandari@gmail.com", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-016-02", "full_name": "Dibyan Rajopadhyay", "role": "member", "food_preference": "Non-Veg" }
+    ]
+  },
+  {
+    "team_code": "TEAM-017",
+    "team_name": "Nexora",
+    "leader_name": "Samyog Adhikari",
+    "school_or_org": "National School of Sciences",
+    "contact_phone": "",
+    "contact_email": "",
+    "has_mentor": false,
+    "mentor_name": "",
+    "food_note_raw": "2 Veg / 2 Non-Veg",
+    "attachment_url": "https://drive.google.com/open?id=173cxUdGEi3uoug7ar3OxYlcda7E9X1Rv",
+    "id_doc_urls": [
+      "https://drive.google.com/file/d/1YNgggZ2drOxrW5oXdIHuZrT1hLMbUpJr/view?usp=sharing",
+      "https://drive.google.com/file/d/1i2ph-RxgH0gdxc1E8IakioI_SUyfkAMO/view?usp=sharing",
+      "https://drive.google.com/file/d/1gO9hHQTjq0EsbIt9ZV6l74JYu9MFsNJZ/view?usp=sharing",
+      "https://drive.google.com/file/d/1JD_4LKT5WWOYYZKm6JmAbPFI8BM4z_8i/view?usp=sharing"
+    ],
+    "registered_at": "2026-12-03 20:07:28",
+    "members": [
+      { "attendee_id": "TEAM-017-01", "full_name": "Samyog Adhikari", "role": "leader", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-017-02", "full_name": "Dibash Lamichhane", "role": "member", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-017-03", "full_name": "Jonish Neupane", "role": "member", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-017-04", "full_name": "Raunak Jha", "role": "member", "food_preference": "Unset" }
+    ]
+  },
+  {
+    "team_code": "TEAM-018",
+    "team_name": "Akth",
+    "leader_name": "Aarambha Khatiwada",
+    "school_or_org": "Reliance Public School",
+    "contact_phone": "9851022886",
+    "contact_email": "aarambhakhatiwada12@gmail.com",
+    "has_mentor": true,
+    "mentor_name": "Birendra Manandhar",
+    "food_note_raw": "non veg 4",
+    "attachment_url": "https://drive.google.com/open?id=1zYIYRZWYX7zApoL-BLXOk4KhOy7W9x-R",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=1visERy_sncLlm47_p28kekIPoy63XSAd"
+    ],
+    "registered_at": "2026-12-03 20:58:36",
+    "members": [
+      { "attendee_id": "TEAM-018-01", "full_name": "Aarambha Khatiwada", "role": "leader", "email": "aarambhakhatiwada12@gmail.com", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-018-02", "full_name": "Abhinav Hamal", "role": "member", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-018-03", "full_name": "Shaswot Niraula", "role": "member", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-018-04", "full_name": "Birendra Manandhar", "role": "mentor", "food_preference": "Non-Veg" }
+    ]
+  },
+  {
+    "team_code": "TEAM-019",
+    "team_name": "Team Shristi",
+    "leader_name": "Arnab Shrestha",
+    "school_or_org": "Shristi Academy",
+    "contact_phone": "9845268747",
+    "contact_email": "arnabkung@gmail.com",
+    "has_mentor": true,
+    "mentor_name": "Surendra Timalsina",
+    "food_note_raw": "Non veg 3 (Reg form: 4 Non-Veg, also listed Adhrit Sharma)",
+    "attachment_url": "https://drive.google.com/open?id=1SdoPQTdPuiGWpuQ6Hh_Y_oGT7qYC97Ce",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=1wyYO1IGg1WD5Hu8UDDhzGa9RI14DkKyJ"
+    ],
+    "registered_at": "2026-12-03 21:44:06",
+    "members": [
+      { "attendee_id": "TEAM-019-01", "full_name": "Arnab Shrestha", "role": "leader", "email": "arnabkung@gmail.com", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-019-02", "full_name": "Sarbagya Adhikari", "role": "member", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-019-03", "full_name": "Aarav Ghimire", "role": "member", "food_preference": "Non-Veg" },
+      { "attendee_id": "TEAM-019-04", "full_name": "Surendra Timalsina", "role": "mentor", "email": "surendrat@shristiacademy.edu.np", "food_preference": "Unset" }
+    ]
+  },
+  {
+    "team_code": "TEAM-020",
+    "team_name": "System32",
+    "leader_name": "Shaswat Pandey",
+    "school_or_org": "Shivapuri Secondary School",
+    "contact_phone": "9768604088",
+    "contact_email": "shaswotpandey2067@gmail.com",
+    "has_mentor": true,
+    "mentor_name": "Sagun Babu Adhikari",
+    "food_note_raw": "1 Veg, 4 Non-Veg",
+    "attachment_url": "",
+    "id_doc_urls": [
+      "https://drive.google.com/open?id=1xCdPV_RBmQxjxeOFvTQ_GR0HFrjK8zZE",
+      "https://drive.google.com/open?id=1R_WzZHfONOk7hZtSGncvBuEixK3zcDHg",
+      "https://drive.google.com/open?id=19u5T9WwnUlGOVSsg0NsRvRPm6VGM8cg6",
+      "https://drive.google.com/open?id=1B0YI8T6z7n5D0CzUIlmLf23WyxfmKKZc"
+    ],
+    "registered_at": "2026-12-01 15:33:54",
+    "members": [
+      { "attendee_id": "TEAM-020-01", "full_name": "Shaswat Pandey", "role": "leader", "email": "shaswotpandey2067@gmail.com", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-020-02", "full_name": "Fatta Bahadur Ghale Magar", "role": "member", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-020-03", "full_name": "Roshan Ghimire", "role": "member", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-020-04", "full_name": "Roshan Tamang", "role": "member", "food_preference": "Unset" },
+      { "attendee_id": "TEAM-020-05", "full_name": "Sagun Babu Adhikari", "role": "mentor", "email": "ersagun.edu@gmail.com", "food_preference": "Unset" }
+    ]
+  }
+]

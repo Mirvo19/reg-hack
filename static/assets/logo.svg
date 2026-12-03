@@ -1,0 +1,21 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_3185_722)">
+<rect width="512" height="512" rx="256" fill="#4696D2"/>
+<path d="M216 232L168 272L128 384L176 408L208 376L224 400L104 544H264H416L360 424L304 296L336 272L320 224L272 248L264 232H216Z" fill="white"/>
+<path d="M208 224L160 256L152 224L184 200L208 224Z" fill="white"/>
+<path d="M224 208L248 184V160M264 216L304 176V152M304 152V88M304 152H352L368 112M248 160V112M248 160H200L184 136" stroke-width="16" stroke="white"/>
+<circle cx="248" cy="104" r="24" fill="white"/>
+<circle cx="176" cy="120" r="24" fill="white"/>
+<circle cx="305.594" cy="72" r="24" fill="white"/>
+<circle cx="368" cy="104" r="24" fill="white"/>
+<circle cx="248" cy="312" r="8" fill="#4696D2" stroke-width="32" stroke="#4696D2"/>
+<circle cx="312" cy="408" r="8" fill="#4696D2" stroke-width="32" stroke="#4696D2"/>
+<circle cx="232" cy="472" r="8" fill="#4696D2" stroke-width="32" stroke="#4696D2"/>
+<path d="M232 472L312 408M232 472L248 312M232 472L88 448M232 472L400 552L312 408M312 408L248 312M312 408L352 304L248 312M248 312L120 352M248 312L184 248M248 312L256 224" stroke-width="16" stroke="#4696D2"/>
+</g>
+<defs>
+<clipPath id="clip0_3185_722">
+<rect width="512" height="512" rx="256" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block title %}Staff Login — {{ event_config.event_name }}{% endblock %}
+
+{% block body %}
+<div class="login-shell">
+  <div class="login-topbar">
+    <button type="button" id="theme-toggle-btn" class="btn btn-ghost btn-sm">Dark Mode</button>
+  </div>
+
+  <main class="login-card" role="main">
+    <div class="login-brand">
+      {% if logo_info.brandmark_url %}
+        <div class="login-brandmark-wrap">
+          <img src="{{ logo_info.brandmark_url }}" alt="{{ event_config.event_name }}" class="login-brandmark brandmark-light">
+          <img src="{{ logo_info.brandmark_dark_url }}" alt="{{ event_config.event_name }}" class="login-brandmark brandmark-dark">
+          {% if event_config.event_date %}
+            <span class="login-subtitle">Staff Check-In · {{ event_config.event_date }}</span>
+          {% endif %}
+        </div>
+      {% else %}
+        {% if logo_info.url %}
+          <img src="{{ logo_info.url }}" alt="{{ event_config.event_name }} logo" class="login-logo">
+        {% else %}
+          <div class="logo-fallback logo-fallback-lg">{{ event_config.event_name[:2] | upper }}</div>
+        {% endif %}
+        <div>
+          <h1 class="login-title">{{ event_config.event_name }}</h1>
+          <p class="login-subtitle">
+            Staff Check-In{% if event_config.event_date %} · {{ event_config.event_date }}{% endif %}
+          </p>
+        </div>
+      {% endif %}
+    </div>
+
+    {% if password_missing %}
+      <div class="alert alert-danger" role="alert">
+        <strong>Setup Required:</strong> <code>STAFF_PASSWORD</code> is not set in <code>.env</code>. Configure it on the server before logging in.
+      </div>
+    {% endif %}
+
+    {% if error %}
+      <div class="alert alert-danger" role="alert">
+        {{ error }}
+      </div>
+    {% endif %}
+
+    <form method="post" action="{{ url_for('login') }}" class="login-form">
+      <label for="staff-password" class="field-label">Staff Password / PIN</label>
+      <input
+        id="staff-password"
+        name="password"
+        type="password"
+        class="text-input"
+        placeholder="Enter staff password"
+        autocomplete="current-password"
+        required
+        autofocus
+      >
+      <button type="submit" class="btn btn-accent btn-block">Unlock Check-In Desk</button>
+    </form>
+  </main>
+</div>
+{% endblock %}

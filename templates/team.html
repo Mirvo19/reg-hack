@@ -1,0 +1,209 @@
+{% extends "base.html" %}
+
+{% block title %}{{ team.team_name }} — {{ event_config.event_name }}{% endblock %}
+
+{% block body %}
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand-group">
+      <a href="{{ url_for('index') }}" class="btn btn-outline btn-sm">&larr; Teams</a>
+      {% if logo_info.url %}
+        <img src="{{ logo_info.url }}" alt="{{ event_config.event_name }} logo" class="topbar-logo">
+      {% endif %}
+      <span class="brand-name">{{ event_config.event_name }}</span>
+    </div>
+
+    <div class="topbar-actions">
+      <button type="button" id="open-member-btn" class="btn btn-accent btn-sm">+ Add Member</button>
+      <a href="{{ url_for('export_csv') }}" class="btn btn-outline btn-sm">CSV</a>
+      <button type="button" id="theme-toggle-btn" class="btn btn-ghost btn-sm">Dark Mode</button>
+      <form method="post" action="{{ url_for('logout') }}" class="inline-form">
+        <button type="submit" class="btn btn-ghost btn-sm">Log Out</button>
+      </form>
+    </div>
+  </div>
+</header>
+
+<main class="workspace">
+  <div id="status-banner" class="alert alert-danger hidden" role="alert" aria-live="polite"></div>
+
+  <section class="team-hero" aria-label="Team">
+    <div class="team-hero-top">
+      <div class="team-hero-title-wrap">
+        <div id="team-title-row" class="team-title-row">
+          <h1 id="team-name-heading" class="team-hero-title">{{ team.team_name }}</h1>
+          <button type="button" id="rename-team-btn" class="btn btn-ghost btn-sm">Rename</button>
+        </div>
+
+        <form id="rename-team-form" class="rename-form hidden">
+          <input
+            type="text"
+            id="rename-team-input"
+            class="text-input rename-input"
+            value="{{ team.team_name }}"
+            maxlength="120"
+            required
+          >
+          <button type="submit" id="save-rename-btn" class="btn btn-accent btn-sm">Save</button>
+          <button type="button" id="cancel-rename-btn" class="btn btn-outline btn-sm">Cancel</button>
+        </form>
+
+        {% if team.school_or_org or team.contact_phone or team.contact_email or team.mentor_name or team.food_note_raw %}
+          <table class="team-info-table">
+            <tbody>
+              {% if team.school_or_org %}
+                <tr>
+                  <th>School</th>
+                  <td>{{ team.school_or_org }}</td>
+                </tr>
+              {% endif %}
+              {% if team.contact_phone %}
+                <tr>
+                  <th>Phone</th>
+                  <td class="tabular-cell">{{ team.contact_phone }}</td>
+                </tr>
+              {% endif %}
+              {% if team.contact_email %}
+                <tr>
+                  <th>Email</th>
+                  <td>{{ team.contact_email }}</td>
+                </tr>
+              {% endif %}
+              {% if team.mentor_name %}
+                <tr>
+                  <th>Mentor</th>
+                  <td>
+                    {{ team.mentor_name }}
+                    {% if team.other_mentor_teams %}
+                      <span class="shared-mentor-inline">
+                        (Also mentor in
+                        {% for ot in team.other_mentor_teams -%}
+                          <a href="{{ url_for('team_detail', team_id=ot.team_id) }}" class="shared-team-link">{{ ot.team_name }}</a>{% if not loop.last %}, {% endif %}
+                        {%- endfor %})
+                      </span>
+                    {% endif %}
+                  </td>
+                </tr>
+              {% endif %}
+              {% if team.food_note_raw %}
+                <tr>
+                  <th>Submitted Food</th>
+                  <td>{{ team.food_note_raw }}</td>
+                </tr>
+              {% endif %}
+            </tbody>
+          </table>
+        {% endif %}
+      </div>
+
+      <div class="team-hero-right">
+        <div class="team-mini-stats">
+          <div class="mini-stat mini-stat-success">
+            <span class="mini-stat-label">Checked In</span>
+            <span class="mini-stat-value" id="team-stat-checked">{{ team.stats.checked_in }} / {{ team.stats.total }}</span>
+          </div>
+          <div class="mini-stat mini-stat-accent">
+            <span class="mini-stat-label">ID Verified</span>
+            <span class="mini-stat-value" id="team-stat-id">{{ team.stats.id_verified }} / {{ team.stats.total }}</span>
+          </div>
+        </div>
+
+        {% if team.attachment_url or team.id_doc_urls %}
+          <div class="team-links-row">
+            {% if team.attachment_url %}
+              <a href="{{ team.attachment_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-accent">
+                Verify Payment &#8599;
+              </a>
+            {% endif %}
+            {% if team.id_doc_urls %}
+              {% for id_url in team.id_doc_urls %}
+                <a href="{{ id_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-highlight">
+                  View ID {{ loop.index }} &#8599;
+                </a>
+              {% endfor %}
+            {% endif %}
+          </div>
+        {% endif %}
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="Members">
+    <div id="member-grid" class="member-grid"></div>
+  </section>
+</main>
+
+<div id="member-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="member-modal-title">
+  <div class="modal-panel">
+    <div class="modal-header">
+      <h2 id="member-modal-title" class="modal-title">Add Member</h2>
+      <button type="button" id="close-member-btn" class="btn btn-ghost btn-sm">Close</button>
+    </div>
+
+    <div id="member-error" class="alert alert-danger hidden" role="alert"></div>
+
+    <form id="member-form" class="walkin-form">
+      <div class="form-row">
+        <label for="member-name" class="field-label">Name <span class="required-mark">*</span></label>
+        <input id="member-name" name="full_name" type="text" class="text-input" required maxlength="160" placeholder="Full name">
+      </div>
+
+      <div class="form-grid-2">
+        <div class="form-row">
+          <label for="member-role" class="field-label">Role</label>
+          <select id="member-role" name="role" class="select-input">
+            <option value="member">Member</option>
+            <option value="leader">Leader</option>
+            <option value="mentor">Mentor</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label for="member-food" class="field-label">Food</label>
+          <select id="member-food" name="food_preference" class="select-input">
+            {% for opt in food_options %}
+              <option value="{{ opt }}">{{ opt }}</option>
+            {% endfor %}
+          </select>
+        </div>
+      </div>
+
+      <div class="walkin-checks">
+        {% for item in checklist_items %}
+          {% if item.key in ("id_verified", "checked_in") %}
+            <label class="check-option">
+              <input
+                type="checkbox"
+                name="{{ item.key }}"
+                {% if item.key == "checked_in" %}checked{% endif %}
+              >
+              <span>{{ item.label }}</span>
+            </label>
+          {% endif %}
+        {% endfor %}
+      </div>
+
+      <div class="form-row">
+        <label for="member-notes" class="field-label">Note</label>
+        <input id="member-notes" name="notes" type="text" class="text-input" maxlength="1000" placeholder="Optional">
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" id="cancel-member-btn" class="btn btn-outline">Cancel</button>
+        <button type="submit" id="submit-member-btn" class="btn btn-accent">Add</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script id="initial-team-data" type="application/json">
+{{ {
+  "team": team,
+  "checklistItems": checklist_items,
+  "foodOptions": food_options
+} | tojson }}
+</script>
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/team.js') }}"></script>
+{% endblock %}

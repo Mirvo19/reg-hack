@@ -1,0 +1,24 @@
+{
+  "event_name": "DeerHack School Edition 2026",
+  "event_date": "5 Dec",
+  "accent_color": "#0B57D0",
+  "food_options": [
+    "Unset",
+    "Veg",
+    "Non-Veg",
+    "Vegan",
+    "Other"
+  ],
+  "checklist_items": [
+    {
+      "key": "id_verified",
+      "label": "ID Verified",
+      "type": "id"
+    },
+    {
+      "key": "checked_in",
+      "label": "Checked In",
+      "type": "checkin"
+    }
+  ]
+}

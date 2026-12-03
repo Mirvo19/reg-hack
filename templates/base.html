@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}{{ event_config.event_name }} — Check-In{% endblock %}</title>
+  {% if logo_info.favicon_url %}
+    <link rel="icon" type="image/svg+xml" href="{{ logo_info.favicon_url }}">
+  {% endif %}
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("checkin_theme");
+        var theme = saved === "dark" || saved === "light"
+          ? saved
+          : (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@8..144,400..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+  <style>
+    :root {
+      --accent: {{ event_config.accent_color }};
+      --accent-hover: {{ event_config.accent_hover }};
+      --accent-fg: {{ event_config.accent_fg }};
+    }
+  </style>
+</head>
+<body>
+  {% block body %}{% endblock %}
+  <script>
+    (function () {
+      var btn = document.getElementById("theme-toggle-btn");
+      function syncThemeButton() {
+        if (!btn) return;
+        var current = document.documentElement.getAttribute("data-theme") || "light";
+        btn.textContent = current === "dark" ? "Light Mode" : "Dark Mode";
+        btn.setAttribute("aria-pressed", current === "dark" ? "true" : "false");
+      }
+      if (btn) {
+        syncThemeButton();
+        btn.addEventListener("click", function () {
+          var current = document.documentElement.getAttribute("data-theme") || "light";
+          var next = current === "dark" ? "light" : "dark";
+          document.documentElement.setAttribute("data-theme", next);
+          try { localStorage.setItem("checkin_theme", next); } catch (e) {}
+          syncThemeButton();
+        });
+      }
+    })();
+  </script>
+  {% block scripts %}{% endblock %}
+</body>
+</html>
