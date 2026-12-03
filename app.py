@@ -592,14 +592,14 @@ def create_app(test_config: dict[str, Any] | None = None) -> Flask:
         if request.method == "POST":
             submitted = request.form.get("password", "")
             if password_missing:
-                error = "Staff password is not configured. Set STAFF_PASSWORD in .env on the server."
+                error = "Voulunteerpassword is not configured. Set STAFF_PASSWORD in .env on the server."
             elif submitted and hmac.compare_digest(submitted, configured_password):
                 session.clear()
                 session["staff_authenticated"] = True
                 session.permanent = True
                 return redirect(url_for("index"))
             else:
-                error = "Invalid staff password. Please try again."
+                error = "Invalid Voulunteerpassword. Please try again."
 
         return render_template(
             "login.html",

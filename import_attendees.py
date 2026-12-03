@@ -77,7 +77,7 @@ def sync_seed_attendees(
     Supports both team-grouped JSON (objects with 'members' lists) and flat
     attendee JSON objects. Existing records matched by team_code, attendee_id,
     or email are left untouched so live check-in state, ID verification flags,
-    food preferences, and staff notes are never overwritten.
+    food preferences, and Voulunteernotes are never overwritten.
     """
     resolved_seed = Path(seed_path) if seed_path else DEFAULT_SEED_PATH
     if not resolved_seed.exists():

@@ -124,7 +124,7 @@ def test_auth_gate_blocks_unauthenticated_access(app_ctx):
 
     bad_login = _login(client, "wrong-password")
     assert bad_login.status_code == 200
-    assert b"Invalid staff password" in bad_login.data
+    assert b"Invalid Voulunteerpassword" in bad_login.data
 
     good_login = _login(client, "test-pin-123")
     assert good_login.status_code == 302

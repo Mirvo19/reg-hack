@@ -300,7 +300,7 @@
       body: JSON.stringify({ flag: flagKey, value: targetValue }),
     })
       .then(function (res) {
-        if (res.status === 401) throw { auth: true, message: "Your staff session expired." };
+        if (res.status === 401) throw { auth: true, message: "Your Voulunteersession expired." };
         return res.json().then(function (data) {
           if (!res.ok) throw { message: data.error || "Failed to update status." };
           return data;
@@ -330,7 +330,7 @@
       body: JSON.stringify({ food_preference: newValue }),
     })
       .then(function (res) {
-        if (res.status === 401) throw { auth: true, message: "Your staff session expired." };
+        if (res.status === 401) throw { auth: true, message: "Your Voulunteersession expired." };
         return res.json().then(function (data) {
           if (!res.ok) throw { message: data.error || "Failed to save food preference." };
           return data;
@@ -361,7 +361,7 @@
       body: JSON.stringify({ notes: noteText }),
     })
       .then(function (res) {
-        if (res.status === 401) throw { auth: true, message: "Your staff session expired." };
+        if (res.status === 401) throw { auth: true, message: "Your Voulunteersession expired." };
         return res.json().then(function (data) {
           if (!res.ok) throw { message: data.error || "Failed to save note." };
           return data;
@@ -407,7 +407,7 @@
       body: JSON.stringify({ team_name: newName }),
     })
       .then(function (res) {
-        if (res.status === 401) throw { auth: true, message: "Your staff session expired." };
+        if (res.status === 401) throw { auth: true, message: "Your Voulunteersession expired." };
         return res.json().then(function (data) {
           if (!res.ok) throw { message: data.error || "Failed to rename team." };
           return data;
@@ -468,7 +468,7 @@
       }),
     })
       .then(function (res) {
-        if (res.status === 401) throw { auth: true, message: "Your staff session expired." };
+        if (res.status === 401) throw { auth: true, message: "Your Voulunteersession expired." };
         return res.json().then(function (data) {
           if (!res.ok) throw { message: data.error || "Could not add member." };
           return data;

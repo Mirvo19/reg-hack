@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 
-{% block title %}Staff Login — {{ event_config.event_name }}{% endblock %}
+{% block title %}VoulunteerLogin — {{ event_config.event_name }}{% endblock %}
 
 {% block body %}
 <div class="login-shell">
@@ -15,7 +15,7 @@
           <img src="{{ logo_info.brandmark_url }}" alt="{{ event_config.event_name }}" class="login-brandmark brandmark-light">
           <img src="{{ logo_info.brandmark_dark_url }}" alt="{{ event_config.event_name }}" class="login-brandmark brandmark-dark">
           {% if event_config.event_date %}
-            <span class="login-subtitle">Staff Check-In · {{ event_config.event_date }}</span>
+            <span class="login-subtitle">VoulunteerCheck-In · {{ event_config.event_date }}</span>
           {% endif %}
         </div>
       {% else %}
@@ -27,7 +27,7 @@
         <div>
           <h1 class="login-title">{{ event_config.event_name }}</h1>
           <p class="login-subtitle">
-            Staff Check-In{% if event_config.event_date %} · {{ event_config.event_date }}{% endif %}
+            VoulunteerCheck-In{% if event_config.event_date %} · {{ event_config.event_date }}{% endif %}
           </p>
         </div>
       {% endif %}
@@ -46,13 +46,13 @@
     {% endif %}
 
     <form method="post" action="{{ url_for('login') }}" class="login-form">
-      <label for="staff-password" class="field-label">Staff Password / PIN</label>
+      <label for="staff-password" class="field-label">VoulunteerPassword / PIN</label>
       <input
         id="staff-password"
         name="password"
         type="password"
         class="text-input"
-        placeholder="Enter staff password"
+        placeholder="Enter Voulunteerpassword"
         autocomplete="current-password"
         required
         autofocus
