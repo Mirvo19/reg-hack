@@ -513,7 +513,7 @@ body {
 /* Team Tiles Grid (Main Screen) */
 .team-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
   gap: 16px;
 }
 
@@ -652,7 +652,8 @@ body {
 }
 
 .team-hero-title-wrap {
-  flex: 1 1 380px;
+  flex: 1 1 300px;
+  min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -720,6 +721,7 @@ body {
 .team-info-table td {
   color: var(--text);
   font-weight: 500;
+  overflow-wrap: anywhere;
   word-break: break-word;
 }
 
@@ -795,7 +797,7 @@ body {
 /* Individual Member Tiles */
 .member-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
   gap: 16px;
 }
 
@@ -1016,6 +1018,8 @@ body {
 .modal-panel {
   width: 100%;
   max-width: 500px;
+  max-height: calc(100vh - 32px);
+  overflow-y: auto;
   background-color: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
@@ -1086,15 +1090,135 @@ body {
   .counters-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .team-mini-stats {
+    width: 100%;
+  }
+
+  .mini-stat {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .topbar {
+    position: static;
+  }
+
+  .topbar-inner {
+    padding: 10px 14px;
+    gap: 10px;
+  }
+
+  .topbar-actions {
+    width: 100%;
+    gap: 6px;
+  }
+
+  .topbar-actions .btn,
+  .topbar-actions .inline-form {
+    flex: 1 1 auto;
+  }
+
+  .topbar-actions .inline-form .btn {
+    width: 100%;
+  }
+
+  .workspace {
+    padding: 14px;
+    gap: 14px;
+  }
+
+  .controls-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-wrap {
+    flex: none;
+    width: 100%;
+  }
+
+  .filter-tabs {
+    width: 100%;
+  }
+
+  .filter-tab {
+    flex: 1 1 0;
+    padding: 0 8px;
+    text-align: center;
+  }
+
+  .select-compact {
+    width: 100%;
+  }
+
+  .text-input,
+  .search-input,
+  .select-input {
+    font-size: 16px;
+  }
 }
 
 @media (max-width: 540px) {
+  .counter-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+    padding: 12px 14px;
+  }
+
+  .counter-value {
+    font-size: 20px;
+  }
+
+  .team-hero,
+  .team-tile,
+  .member-tile {
+    padding: 16px;
+  }
+
+  .team-hero-title {
+    font-size: 21px;
+  }
+
+  .team-info-table th {
+    width: 96px;
+    padding: 7px 10px;
+    font-size: 13px;
+  }
+
+  .team-info-table td {
+    padding: 7px 10px;
+    font-size: 13.5px;
+  }
+
+  .team-links-row {
+    width: 100%;
+  }
+
+  .team-links-row .btn {
+    flex: 1 1 auto;
+  }
+
   .form-grid-2 {
     grid-template-columns: 1fr;
   }
 
   .team-grid,
   .member-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .login-card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 360px) {
+  .member-toggles {
     grid-template-columns: 1fr;
   }
 }
